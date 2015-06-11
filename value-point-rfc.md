@@ -23,13 +23,21 @@ Possible formats:
   - Cons
 - Degrees Minutes Seconds
   - Pros
+    - Standard (unless we replace the space to make it atomic)
   - Cons
+    - Special symbols (degree) are hard to type on US keyboards
+    - If we use plain single and double quotes, it doesn't match the rest of Ren
+    - Only has meaning for lat-lon values
+    - Mixes numeric and compass direction text values
+    - 4 delimiter types in a single value [° ' ['' | "] -]
 - Decimal Degrees
   - Pros
+    - lat-lon is a simple numeric pair
   - Cons
 - Degrees DecimalMinutes
   - Pros
   - Cons
+    - lat-lon is two [int dec] pairs
 - WGS84
   - Pros
   - Cons
@@ -45,6 +53,40 @@ If we fix the size for pair, triplet, and quad values, they can be structs when 
 
 Examples:
 
+> Latitude	40°26'46''N
+
+> Longitude	79°58'56''W
+
+> Calculated Values - based on Degrees Lat Long to seven decimal places.
+
+> Position Type	Lat Lon
+
+> Degrees Lat Long 	40.4461111°, -079.9822222°
+
+> Degrees Minutes	40°26.76667', -079°58.93333'
+
+> Degrees Minutes Seconds 	40°26'46.0000", -079°58'56.0000"
+
+> UTM	17T 586309mE 4477770mN
+
+> MGRS	17TNE8630977770
+
+> Grid North	0.7°
+
+> GARS	201LW11
+
+> Maidenhead	FN00AK27DB26
+
+> GEOREF	GJLL01062676
+
+
+    lat-lon: 40°26'46''N-79°58'56''W 
+    lat-lon: [40x26x46 -79x58x56]
+    lat-lon: [40.26.46 -79.58.56] ; Unless tuple parts have to be [0-255]
+    lat-lon: 40.4461111x-079.9822222
+    lat-lon: [40x26.76667 -079x58.93333]
+
+    points: [40°26'46''N-79°58'56''W 40°26'46''N-79°58'57''W 40°26'46''N-79°58'58''W 40°26'46''N-79°58'59''W]
     points: [[-97.06138 32.837] [-97.06133 32.836] [-97.06124 32.834] [-97.06127 32.832]]
     points: [ -97.06138x32.837   -97.06133x32.836   -97.06124x32.834   -97.06127x32.832 ]
     points: [-97.06138x32.837 -97.06133x32.836 -97.06124x32.834 -97.06127x32.832]
