@@ -26,6 +26,6 @@
 
 ### None
 ### Logic
-### [Point] (https://github.com/Ren-data/Ren/wiki/values/point-rfc)
+### [Point] (https://github.com/Ren-data/Ren/wiki/value-point-rfc)
 ### Tuple
 ### Binary
