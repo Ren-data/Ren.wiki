@@ -14,7 +14,7 @@ Possible formats:
     - Compatible with Rebol and Red for 2-axis values (integer values only for R2)
     - Limits values to numeric
     - Identifiable as a type with meaning, as opposed to a generic block
-    - Numeric only. No compass directions included.
+    - Numeric only. No compass directions to make it geo specific.
   - Cons
     - Not easy to read with multiple decimal values?
     - Most systems use bracketed values (though they don't agree on what brackets to use).
