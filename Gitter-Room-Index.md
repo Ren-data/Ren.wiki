@@ -7,4 +7,5 @@
 
 - [Map](https://gitter.im/Ren-data/Ren/map) Chat about map values
 - [Point](https://gitter.im/Ren-data/Ren/point) Chat about point values
+- [Tuple](https://gitter.im/Ren-data/Ren/tuple) Chat about tuple values
 
