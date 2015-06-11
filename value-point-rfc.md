@@ -1,15 +1,23 @@
 Purpose:
+Points are an n-tuple of numeric values used to denote spatial coordinates.
 
-Rebol: A pair! datatype is used to indicate spatial coordinates, such as positions on a display. They are used for both positions and sizes. Pairs are used primarily in REBOL/View.
+> Rebol: A pair! datatype is used to indicate spatial coordinates, such as positions on a display. They are used for both positions and sizes. Pairs are used primarily in REBOL/View.
 
 Goals:
-Do as much as we can with as little as possible. By this, I mean that a relatively general format can cover a lot of ground, and be used in more specific dialects with extended information.
+Do as much as we can with as little syntax as possible. By this, I mean that a relatively general format can cover a lot of ground, and be used in more specific dialects with extended information. e.g., to do geo points, we really need more information to go with the coordinate ([spatial reference](http://en.wikipedia.org/wiki/Spatial_reference_system), [coordinate system](http://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system), [datum](http://en.wikipedia.org/wiki/Geodetic_datum), etc.).
 
 
 Possible formats:
 - Redbol pair!, extended
   - Pros
+    - Atomic (visually as well as lexically)
+    - Compatible with Rebol and Red for 2-axis values (integer values only for R2)
+    - Limits values to numeric
+    - Identifiable as a type with meaning, as opposed to a generic block
+    - Numeric only. No compass directions included.
   - Cons
+    - Not easy to read with multiple decimal values?
+    - Most systems use bracketed values (though they don't agree on what brackets to use).
 - Block format
   - Pros
   - Cons
@@ -31,20 +39,34 @@ Part Names:
 - Rotation
 - Measure
 
+Thoughts:
+
+If we fix the size for pair, triplet, and quad values, they can be structs when mapped to languages. Otherwise they could be vectors/arrays.
+
 Examples:
 
     points: [[-97.06138 32.837] [-97.06133 32.836] [-97.06124 32.834] [-97.06127 32.832]]
-
     points: [ -97.06138x32.837   -97.06133x32.836   -97.06124x32.834   -97.06127x32.832 ]
-
     points: [-97.06138x32.837 -97.06133x32.836 -97.06124x32.834 -97.06127x32.832]
 
+    coordinates: [
+        [[[102.0 2.0] [103 2.0] [103.0 3] [102.0 3.0] [102.0 2.0]]]
+        [[[100 0] [101 0] [101 1] [100 1] [100 0]]
+        [[100.2 0.2] [100.8 0.2] [100.8 0.8] [100.2 0.8] [100.2 0.2]]]
+    ]
+    coordinates: [
+        [102.0x2.0 103x2.0 103.0x3 102.0x3.0 102.0x2.0]
+        [[100x0 101x0 101x1 100x1 100x0]
+        [100.2x0.2 100.8x0.2 100.8x0.8 100.2x0.8 100.2x0.2]]
+    ]
 
 References:
 
-[Coordinate System] (http://en.wikipedia.org/wiki/Coordinate_system): In geometry, a coordinate system is a system which uses one or more numbers, or coordinates, to uniquely determine the position of a point or other geometric element on a manifold such as Euclidean space.[1][2] The order of the coordinates is significant and they are sometimes identified by their position in an ordered tuple and sometimes by a letter, as in "the x-coordinate".
+[Coordinate System] (http://en.wikipedia.org/wiki/Coordinate_system)
+> In geometry, a coordinate system is a system which uses one or more numbers, or coordinates, to uniquely determine the position of a point or other geometric element on a manifold such as Euclidean space.[1][2] The order of the coordinates is significant and they are sometimes identified by their position in an ordered tuple and sometimes by a letter, as in "the x-coordinate".
 
-[Well Known Text] (http://en.wikipedia.org/wiki/Well-known_text): Coordinates for geometries may be 2D (x, y), 3D (x, y, z), 4D (x, y, z, m) with an m value that is part of a linear referencing system or 2D with an m value (x, y, m).
+[Well Known Text] (http://en.wikipedia.org/wiki/Well-known_text)
+> Coordinates for geometries may be 2D (x, y), 3D (x, y, z), 4D (x, y, z, m) with an m value that is part of a linear referencing system or 2D with an m value (x, y, m).
 
     POINT (30 10)
     POINT ZM (1 1 5 60)
@@ -68,7 +90,6 @@ References:
     {Rr, Ttheta, Pphi}
     Coordinates [Bipolar]
     {Uu, Vv, Zz}
-
 
 [geojson] (http://geojson.org/geojson-spec.html)
 
