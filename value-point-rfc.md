@@ -120,6 +120,19 @@ References:
 
 [arcgis text] (http://help.arcgis.com/en/geodatabase/10.0/sdk/arcsde/concepts/geometry/representations/text.htm)
 
+> A geographic coordinate system object contains the following information:
+- Name
+- Datum
+- Angular unit of measure
+- Prime meridian
+
+> A projected coordinate system contains the geographic coordinate system information and the following:
+- Linear unit of measure
+- Map projection
+- Projection parameters
+
+> Many analysis techniques and data are designed for two-dimensional or planar coordinates. Three-dimensional geographic data is converted to planar coordinates via a map projection.
+
 [arcgis REST API] (http://resources.arcgis.com/en/help/arcgis-rest-api/index.html#//02r3000001m9000000)
 
 [IBM Spatial text] (http://www-01.ibm.com/support/knowledgecenter/SSGU8G_12.1.0/com.ibm.spatial.doc/ids_spat_267.htm)
