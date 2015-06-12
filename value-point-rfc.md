@@ -1,13 +1,39 @@
-Purpose:
+## Purpose
 Points are an n-tuple of numeric values used to denote spatial coordinates.
+
+## Goals
+Do as much as we can with as little syntax as possible. By this, I mean that a relatively general format can cover a lot of ground, and be used in more specific dialects with extended information. e.g., to do geo points, we really need more information to go with the coordinate ([spatial reference](http://en.wikipedia.org/wiki/Spatial_reference_system), [coordinate system](http://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system), [datum](http://en.wikipedia.org/wiki/Geodetic_datum), etc.).
+
+## Thoughts
+
+As with other values, there is a tradeoff in applying constraints. For example, a simple grammar rule of 
+
+<dt><i>point</i> ::= <i>number</i>&nbsp;<tt><sub>some</sub></tt><i>axis</i></dt>
+<dt><i>axis</i> ::= <b><tt>x</tt></b> <i>number</i></dt><br>
+    
+Means points can have 2+ axes, with no upper limit. While that offers flexibility, there is less value added with each axis and the coordinate semantics become lost. 4-axis (quad) values will be used in some domains, but 3-axis values (triplet) and 2-axis values (pair) values will be common. Limiting point values to an upper limit of 4, or even 3 axes will likely not prove too limiting in practice. i.e.
+
+<dt><i>point</i> ::= <i>number</i>&nbsp;<tt><sub>1 to 3</sub></tt><i>axis</i></dt>
+<dt><i>axis</i> ::= <b><tt>x</tt></b> <i>number</i></dt><br>
+
+Tighter constraints imposed now also ensure that existing data won't be invalidated if more axes are allowed in the future.
+
+We also need to remember that there are multiple ways Ren is used; the matrix of man-machine exchanges. Constraints we apply for humans should not excessively limit machine exchanges, especially if a majority of human interaction scenarios are not impacted by relaxed constraints. That is, if people use and see integer pairs 95% of the time, we should not say that 4-axis decimal values should be entirely disallowed.
+
+## Recommendation
+
+- Base the format on the Rebol pair! notation, using `x` as the delimiter
+- Allow decimal values
+- Limit points to a maximum of 4 parts (i.e. 4-axis values)
+- Use the names `pair`, `triplet`, and `quad` for 2, 3, and 4-axis values respectively
+- Use the name `point` or `any-point` to encompass all of the above
+
+-------------------------
+
+## Possible formats
 
 > Rebol: A pair! datatype is used to indicate spatial coordinates, such as positions on a display. They are used for both positions and sizes. Pairs are used primarily in REBOL/View.
 
-Goals:
-Do as much as we can with as little syntax as possible. By this, I mean that a relatively general format can cover a lot of ground, and be used in more specific dialects with extended information. e.g., to do geo points, we really need more information to go with the coordinate ([spatial reference](http://en.wikipedia.org/wiki/Spatial_reference_system), [coordinate system](http://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system), [datum](http://en.wikipedia.org/wiki/Geodetic_datum), etc.).
-
-
-Possible formats:
 - Redbol pair!, extended
   - Pros
     - Atomic (visually as well as lexically)
@@ -16,11 +42,18 @@ Possible formats:
     - Identifiable as a type with meaning, as opposed to a generic block
     - Numeric only. No compass directions to make it geo specific.
   - Cons
-    - Not easy to read with multiple decimal values?
+    - Not as easy to read with multiple decimal values
     - Most systems use bracketed values (though they don't agree on what brackets to use).
+
 - Block format
   - Pros
+    - No limit on values
+    - More readable because there is whitespace between values
   - Cons
+    - Less readable, as far as grouping, if there are nested groups of values
+    - Doesn't provide any semantic or visual clue for meaning
+    - Not atomic
+
 - Degrees Minutes Seconds
   - Pros
     - Standard (unless we replace the space to make it atomic)
@@ -30,24 +63,34 @@ Possible formats:
     - Only has meaning for lat-lon values
     - Mixes numeric and compass direction text values
     - 4 delimiter types in a single value [° ' ['' | "] -]
+
 - Decimal Degrees
   - Pros
     - lat-lon is a simple numeric pair
   - Cons
+    - Standard formats include degree symbol and commas
+    - Not atomic
+
 - Degrees DecimalMinutes
   - Pros
   - Cons
     - lat-lon is two [int dec] pairs
+    - Standard formats include degree symbol and commas
+    - Not atomic
+
 - WGS84
   - Pros
+    - Standard in Geodesy domains
   - Cons
+    - Covers, and requires, more than just numeric coordinates for meaning
+    - Not atomic
 
-Part Names:
-- X Y Z 
+## Part Names
+- X Y Z   M   R T P   U V Z
 - Rotation
 - Measure
 
-Thoughts:
+## Thoughts
 
 If we fix the size for pair, triplet, and quad values, they can be structs when mapped to languages. Otherwise they could be vectors/arrays.
 
@@ -102,12 +145,18 @@ Examples:
         [100.2x0.2 100.8x0.2 100.8x0.8 100.2x0.8 100.2x0.2]]
     ]
 
-References:
+## References:
 
 [Coordinate System] (http://en.wikipedia.org/wiki/Coordinate_system)
 > In geometry, a coordinate system is a system which uses one or more numbers, or coordinates, to uniquely determine the position of a point or other geometric element on a manifold such as Euclidean space.[1][2] The order of the coordinates is significant and they are sometimes identified by their position in an ordered tuple and sometimes by a letter, as in "the x-coordinate".
 
-[Well Known Text] (http://en.wikipedia.org/wiki/Well-known_text)
+[Well Known Text] (http://en.wikipedia.org/wiki/Well-known_text) | 
+[WKT2] (http://docs.opengeospatial.org/is/12-063r5/12-063r5.html)
+
+> The WKT string is a representation of the definition of a CRS or coordinate operation. A string describes one CRS or coordinate operation object. Each object is represented by a token comprised of a keyword followed by a set of attributes of the object, the set enclosed by delimiters. Some objects are composed of other objects so the result may be a nested structure. Nesting may continue to any depth.
+
+    EXAMPLE         KEYWORD1[attribute1,KEYWORD2[attribute2,attribute3]]
+
 > Coordinates for geometries may be 2D (x, y), 3D (x, y, z), 4D (x, y, z, m) with an m value that is part of a linear referencing system or 2D with an m value (x, y, m).
 
     POINT (30 10)
