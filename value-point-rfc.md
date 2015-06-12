@@ -11,7 +11,7 @@ As with other values, there is a tradeoff in applying constraints. For example, 
 <dt><i>point</i> ::= <i>number</i>&nbsp;<tt><sub>some</sub></tt><i>axis</i></dt>
 <dt><i>axis</i> ::= <b><tt>x</tt></b> <i>number</i></dt><br>
     
-means points can have 2 or more axes, with no upper limit. While that offers flexibility, there is less value added with each axis and the coordinate semantics become lost. 4-axis (quad) values will be used in some domains, but 3-axis values (triplet) and 2-axis values (pair) values will be common. Limiting point values to an upper limit of 4, or even 3 axes will likely not prove too limiting in practice. i.e.
+means points can have 2 or more axes, with no upper limit. While that offers flexibility, there is less value added with each axis and the coordinate semantics become lost. 4-axis (quad) values will be used in some domains, but 3-axis values (triplet) and 2-axis values (pair) values will be common. Limiting point values to a maximum of 4, or even 3 axes will likely not prove too limiting in practice. i.e.
 
 <dt><i>point</i> ::= <i>number</i>&nbsp;<tt><sub>1 to 3</sub></tt><i>axis</i></dt>
 <dt><i>axis</i> ::= <b><tt>x</tt></b> <i>number</i></dt><br>
