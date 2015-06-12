@@ -41,6 +41,7 @@ We also need to remember that there are multiple ways Ren is used; the matrix of
     - Limits values to numeric
     - Identifiable as a type with meaning, as opposed to a generic block
     - Numeric only. No compass directions to make it geo specific.
+    - `x` is intuitively interpreted as `by`
   - Cons
     - Not as easy to read with multiple decimal values
     - Most systems use bracketed values (though they don't agree on what brackets to use).
