@@ -29,6 +29,23 @@ We also need to remember that there are multiple ways Ren is used; the matrix of
 - Use the name `point` or `any-point` to encompass all of the above
 
 -------------------------
+
+# Votes
+
+Add your name in the appropriate column
+
+| +1          | 0           | -1          | Comment |
+|-------------|-------------|-------------|------------------------------------------|
+| Gregg Irwin |             |             | Author |
+|             |             |             |  |
+|             |             |             |  |
+|             |             |             |  |
+|             |             |             |  |
+|             |             |             |  |
+|             |             |             |  |
+|             |             |             |  |
+
+-------------------------
 # Background
 
 ## Possible formats
