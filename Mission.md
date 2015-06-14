@@ -18,6 +18,44 @@ Ren is a lightweight data-exchange text format. It is programming language indep
 
 ### Considerations
 
+- Simple data should be clear and easy to read and write naturally. 
+- Allow readability, but don't cripple the spec trying to enforce it.
+
+
+#### Simple, but not too simple
+
+#### Generality now versus organic growth
+
+In some cases we can generalize in Ren, allowing a wide range of values that may not be supported in all implementations the same way. Or we can be more restrictive. An example is tuples. Should we limit values in each part to 0-255? If we do, it complicates the grammar slightly, and will also surely lead to people implementing language data structures based on that. What happens, then, if a valid argument is made to allow 4 digits, or any int value? Existing data is still valid (+1) but implementations based on the original spec may not be. And it's *our* fault, because we told them those were the rules.
+
+One of JSON's strengths is that the spec hasn't changed much. Even there, implementations do not strictly adhere to it (e.g. allowing comments or enforcing the 18-level depth limit).
+
+#### General versus specific
+
+
+
 #### Redbol compatibility
 
-#### Implementations in other langauges
+Very important, but arbitrary implementation limits in Redbol languages should not restrict Ren. e.g., valid years in dates in R2 are -65535 to 16383. Limits in Ren should come from the intended and expected use of a value type. 
+
+#### Implementations in other languages
+
+-------------
+
+### Comments
+
+#### Gregg
+
+The limits I see are: 1) What do we need to talk about? 2) How much can we keep in our heads? That's why we need groupings. We also have a tight lexical limit which is important for writing values naturally.
+
+If you want absolute specificity, that's up to you. Ren's goal is to give you *somewhat* specific ways to achieve that, much more than the general tools JSON or Lisp provide. It should lighten your load by giving you a richer vocabulary to build upon. Ren should not judge you, should you ~~ab~~use a datatype for some purpose its creators did not envision or intend.
+
+Ren is a lever and a wedge. The world isn't ready for 50+ datatypes, or we wouldn't be having this conversation. We must ease them, as gently as possible, into the light.
+
+Ren shouldn't be tied to implementation limits. We *cannot* change Ren as, or because, implementations change. That will defeat its purpose.
+
+Ren should be much closer to JSON (broad) than exacting schemas (specific), while still *allowing* you to create specific dialects that, themselves, are defined in Ren. That is, we need to define the parts of speech used to build langauge and communicate. Simple wins every time.
+
+Redbol compatibility is important, but the *core* of Ren should be more general, with specifics coming later at a "higher" level. e.g., Ren has implied-stringwhich covers multiple Redbol types in order to simplify the rules.
+
+I want to write the commandments, the declaration of independence at this point; not the entire bible or detailed laws. We have to hold some truths to be self-evident. And when you take on the task of codifying dialects for every possible datatype that Ren can represent (which is all of them, ever), I will be your biggest fan. But those rules will not be in the Ren core definition.
