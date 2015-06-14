@@ -32,7 +32,9 @@ We also need to remember that there are multiple ways Ren is used; the matrix of
 
 # Votes
 
-Add your name in the appropriate column
+Add your name in the appropriate column.
+
+> If you vote -1, you MUST include an improved proposal or specific suggestion. If you vote +1 or 0, you MAY include an improved proposal or specific suggestion.
 
 | +1          | 0           | -1          | Date       | Comment |
 |-------------|-------------|-------------|------------|------------------------------------------|
