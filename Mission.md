@@ -40,6 +40,10 @@ Very important, but arbitrary implementation limits in Redbol languages should n
 
 #### Implementations in other languages
 
+Rebol has a concept of pseudo types (the any-*! types, number!, and series!). These group value types by how they can be treated and what operations they support. When mapping values to other languages, there are many ways it could be done, and we may provide some reference examples. e.g. any-string! values could just become strings, or they could be a type that contains both the string contents and a metadata tag that an extended parser annotates them with (email!, url!, etc.). Tuplex values with 2, 3, and 4 parts will be common. One or a few generic structures may be used for all of them, or they may map to a generic array or collection.
+
+We need to consider both low level, static languages (C, Go, Red/System), and high level dynamic languages (Python, Ruby, Javascript).
+
 -------------
 
 ### Comments
