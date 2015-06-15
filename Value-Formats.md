@@ -22,7 +22,7 @@
 - Other
   - [None] (https://github.com/Ren-data/Ren/wiki/value-none-rfc)
   - [Logic] (https://github.com/Ren-data/Ren/wiki/value-logic-rfc)
-  - [Point] (https://github.com/Ren-data/Ren/wiki/value-point-rfc)
+  - [Point] (https://github.com/Ren-data/Ren/wiki/value-point-rfc) Points are an n-tuple of numeric values used to denote spatial coordinates.
   - Tuple 
   - [Binary] (https://github.com/Ren-data/Ren/wiki/value-binary-rfc)
 
