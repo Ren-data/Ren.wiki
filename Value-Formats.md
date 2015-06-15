@@ -6,8 +6,8 @@
   - Number
   - Money
   - Percent
-  - [Infinity (INF)] (https://github.com/Ren-data/Ren/wiki/value-INF-rfc)
-  - [Not a Number (NaN)] (https://github.com/Ren-data/Ren/wiki/value-NaN-rfc)
+  - [INF] (https://github.com/Ren-data/Ren/wiki/value-INF-rfc) - Infinity
+  - [NaN] (https://github.com/Ren-data/Ren/wiki/value-NaN-rfc) - Not a Number
 
 - Strings
   - Single-line strings
@@ -20,9 +20,9 @@
   - Relative Time
 
 - Other
-  - [None] (https://github.com/Ren-data/Ren/wiki/value-none-rfc)
-  - [Logic] (https://github.com/Ren-data/Ren/wiki/value-logic-rfc)
-  - [Point] (https://github.com/Ren-data/Ren/wiki/value-point-rfc) Points are an n-tuple of numeric values used to denote spatial coordinates.
+  - [None] (https://github.com/Ren-data/Ren/wiki/value-none-rfc) - Nothing, or no value
+  - [Logic] (https://github.com/Ren-data/Ren/wiki/value-logic-rfc) - True or False
+  - [Point] (https://github.com/Ren-data/Ren/wiki/value-point-rfc) - An n-tuple of numeric values used to denote spatial coordinates
   - Tuple 
   - [Binary] (https://github.com/Ren-data/Ren/wiki/value-binary-rfc)
 
