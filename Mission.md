@@ -14,6 +14,8 @@
 
 Ren is a lightweight data-exchange text format. It is programming language independent with familiar conventions.
 
+Ren is a strongly-typed format. A value's syntax identifies its type.
+
 --------------------
 
 ### Considerations
@@ -23,6 +25,8 @@ Ren is a lightweight data-exchange text format. It is programming language indep
 
 
 #### Simple, but not too simple
+
+We could, if we wanted, define an even simpler format (MinRen) that omits all but the base types (e.g. list, number, symbol, string). That would make it extremely general, and easy to implement. It would also basically make it Lisp. There is something to be said for this, however, and could be considered as a less human friendly alternative for serialization scenarios.
 
 #### Generality now versus organic growth
 
