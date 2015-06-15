@@ -1,6 +1,6 @@
 ## Purpose
 
-Represent an undefined value.
+Represent an undefined value (nil, nothing, no value).
 
 ## Goals
 
