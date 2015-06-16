@@ -1,3 +1,10 @@
+Ren is a vocabulary for certain kinds of values. It is not a language.
+> A vocabulary is a set of words. A language is a vocabulary and rules for what a string of words might mean to a person or a machine that hears them. To define a word is to tell what it means. When you define a word, you add it to your vocabulary and to the vocabulary of each person who hears you. Then you can use the word. -- Guy L. Steele *- Growing a Language*
+
+Ren is a strongly-typed format. A value's syntax (its lexical form) identifies its type.
+
+Ren is a lightweight data-exchange text format. It is programming language independent with familiar conventions.
+
 #### Goals
 - Improve the data signal-to-noise ratio
 - Be easy for humans to read and write
@@ -12,9 +19,6 @@
 - Configuration files
 - Messaging
 
-Ren is a lightweight data-exchange text format. It is programming language independent with familiar conventions.
-
-Ren is a strongly-typed format. A value's syntax identifies its type.
 
 --------------------
 
