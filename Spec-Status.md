@@ -4,7 +4,7 @@ Rough status. [OK] means I think there is general consensus.
 
     none!   [OK]
     logic!  [OK]
-    binary! [OK]
+    binary! [OK, but not sure if base should always be required]
 
     tuple!  [ongoing discussion]
 
