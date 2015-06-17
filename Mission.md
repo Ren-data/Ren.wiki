@@ -20,7 +20,28 @@ Ren is a lightweight data-exchange text format. It is programming language indep
 - Messaging
 
 
---------------------
+-------------------------
+
+# Votes
+
+Add your name in the appropriate column.
+
+> If you vote -1, you MUST include an improved proposal or specific suggestion. If you vote +1 or 0, you MAY include an improved proposal or specific suggestion.
+
+| +1          | 0           | -1          | Date       | Comment |
+|-------------|-------------|-------------|------------|------------------------------------------|
+| Gregg Irwin |             |             | 2015-06-17 | Author |
+|             |             |             |            | |
+|             |             |             |            | |
+|             |             |             |            | |
+|             |             |             |            | |
+|             |             |             |            | |
+|             |             |             |            | |
+|             |             |             |            | |
+|             |             |             |            | |
+|             |             |             |            | |
+
+-------------------------
 
 ### Considerations
 
