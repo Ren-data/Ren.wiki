@@ -31,8 +31,8 @@ Add your name in the appropriate column.
 | +1          | 0           | -1          | Date       | Comment |
 |-------------|-------------|-------------|------------|------------------------------------------|
 | Gregg Irwin |             |             | 2015-06-17 | Author                                   |
-| PeterWAWood |             |             | 2015-06-18 | especially all datatypes should have a   |
-|             |             |             |            | precise literal form                     |
+| PeterWAWood |             |             | 2015-06-18 | especially all datatypes should have a precise literal form |
+|             |             |             |            |                      |
 |             |             |             |            | |
 |             |             |             |            | |
 |             |             |             |            | |
