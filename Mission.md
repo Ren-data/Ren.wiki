@@ -48,6 +48,7 @@ Add your name in the appropriate column.
 - Simple data should be clear and easy to read and write naturally. 
 - Allow readability, but don't cripple the spec trying to enforce it.
 
+> The newest computer can merely compound, at speed, the oldest problem in the relations between human beings, and in the end the communicator will be confronted with the old problem, of what to say and how to say it. -- Edward R Murrow
 
 #### Simple, but not too simple
 
