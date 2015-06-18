@@ -75,6 +75,28 @@ Rebol has a concept of pseudo types (the any-*! types, number!, and series!). Th
 
 We need to consider both low level, static languages (C, Go, Red/System), and high level dynamic languages (Python, Ruby, Javascript).
 
+
+#### From JSON RFC 4627
+
+4.  Parsers
+
+   A JSON parser transforms a JSON text into another representation.  A
+   JSON parser MUST accept all texts that conform to the JSON grammar.
+   A JSON parser MAY accept non-JSON forms or extensions.
+
+   An implementation may set limits on the size of texts that it
+   accepts.  An implementation may set limits on the maximum depth of
+   nesting.  An implementation may set limits on the range of numbers.
+   An implementation may set limits on the length and character contents
+   of strings.
+
+5. Generators
+
+   A JSON generator produces JSON text.  The resulting text MUST
+   strictly conform to the JSON grammar.
+
+
+
 -------------
 
 ### Comments
