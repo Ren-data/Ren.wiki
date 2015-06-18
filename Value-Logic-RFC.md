@@ -66,7 +66,7 @@ These were considered:
     `low`
     `high`
 
-But low and high are common words outside the domain of digital logic circuits. 
+But `low` and `high` are common words outside the domain of digital logic circuits and `on/off` serve a similar purpose.
 
 ## Examples
 
