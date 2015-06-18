@@ -79,6 +79,7 @@ Consider tuples and points. Is is allowed for an implementation to say it only s
 
 Points came up as being problematic as well, once you add more parts. But is there a line where things suddenly get harder? i.e., why is 3 harder than 2? How much harder is 4 than 3?
 
+Maybe the idea behind [TypedArrays] (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Typed_arrays) could be employed: 
 
 #### From JSON RFC 4627
 
