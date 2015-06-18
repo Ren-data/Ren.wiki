@@ -75,6 +75,10 @@ Rebol has a concept of pseudo types (the any-*! types, number!, and series!). Th
 
 We need to consider both low level, static languages (C, Go, Red/System), and high level dynamic languages (Python, Ruby, Javascript).
 
+Consider tuples and points. Is is allowed for an implementation to say it only supports 3 and 4 part tuples? And do we have any say in whether they use separate data structures for 3, 4, and N part tuples or if they have to use a single structure for all? Or how many parts they can have? Do we say "You really shouldn't use a generic collection to store the values, because that's inefficient"? What they SHOULD do is state what their limitations are, and provide good user feedback when they run up against those limits. What we SHOULD do is define types whose limitations make sense, if they exist. For example, I can imagine up to 16 parts being useful in a tuple. It's a nice number for 128-bit values. Someone may want more, at which point it isn't technically valid Ren. Or do we impose any limit at all?
+
+Points came up as being problematic as well, once you add more parts. But is there a line where things suddenly get harder? i.e., why is 3 harder than 2? How much harder is 4 than 3?
+
 
 #### From JSON RFC 4627
 
