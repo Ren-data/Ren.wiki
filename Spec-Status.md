@@ -57,6 +57,8 @@ Rough status. [OK] means I think there is general consensus.
     image! (should be covered by binary and eventual construction syntax rules)
     tag!
 
+    quantity
+
 #### Unsupported
 
     any-function! 
