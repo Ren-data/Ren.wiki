@@ -84,4 +84,5 @@ These were considered:
 ## References
 
 [Wikipedia - Null] (https://en.wikipedia.org/wiki/Null_pointer)
+
 [Wikipedia - Option Type] (https://en.wikipedia.org/wiki/Option_type)
