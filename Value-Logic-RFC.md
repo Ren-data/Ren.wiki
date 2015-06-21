@@ -11,6 +11,13 @@ Represent a logical (true or false) value.
 
 ## Rationale
 
+Most programming languages call this a `bool` or `boolean` which is associated with Boolean algebra and often the numbers 0 and 1. When communicating the state of something it isn't such a good match. We needed a name that covers both binary state (on-off, yes-no) and logical relation concepts.
+
+Allowing more than simple `true` and `false` symbols is important, much as [RFC2119](https://www.ietf.org/rfc/rfc2119.txt) normalizes MUST/SHALL/REQUIRED, SHOULD/RECOMMENDED, and MAY/OPTIONAL. They allow you to use a word that fits best in a given context, while still limiting choices to a reasonable number.
+
+### Type Name
+
+
 ## Recommendation
 
 - Use the following words, case insensitive: [`true` `false` `on` `off` `yes` `no`]
@@ -57,7 +64,7 @@ Add your name in the appropriate column.
 
 # Background
 
-Most programming languages call this a boolean value, but logic values are broader. Ren only defines values for truth and falsity at this time, but a value of 'unknown', if added, would support 3-valued logic. 
+
 
 ## Possible formats
 
