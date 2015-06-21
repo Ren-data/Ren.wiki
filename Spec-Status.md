@@ -38,7 +38,7 @@ Rough status. [OK] means I think there is general consensus.
             map! (map)              [ongoing discussion]
         any-string!
             string!                 [OK]
-            tag!                    [OK]
+            tag!                    [TBD]
             implied-string          [TBD]
                 email! 
                 datatype! 
