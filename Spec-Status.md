@@ -38,6 +38,7 @@ Rough status. [OK] means I think there is general consensus.
             map! (map)              [ongoing discussion]
         any-string!
             string!                 [OK]
+            tag!                    [OK]
             implied-string          [TBD]
                 email! 
                 datatype! 
@@ -54,9 +55,7 @@ Rough status. [OK] means I think there is general consensus.
 
 #### TBD
     
-    image! (should be covered by binary and eventual construction syntax rules)
-    tag!
-
+    char! (could be supported syntax, and called a 'hinted string')
     quantity
 
 #### Unsupported
@@ -65,12 +64,12 @@ Rough status. [OK] means I think there is general consensus.
     any-type! 
     action! 
     bitset! 
-    char! 
     closure! 
     error! 
     event! 
     function! 
     hash! 
+    image! (covered by binary and eventual construction syntax rules)
     library!
     list!
     native! 
