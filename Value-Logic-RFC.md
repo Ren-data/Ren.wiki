@@ -15,9 +15,6 @@ Most programming languages call this a `bool` or `boolean` which is associated w
 
 Allowing more than simple `true` and `false` symbols is important, much as [RFC2119](https://www.ietf.org/rfc/rfc2119.txt) normalizes MUST/SHALL/REQUIRED, SHOULD/RECOMMENDED, and MAY/OPTIONAL. They allow you to use a word that fits best in a given context, while still limiting choices to a reasonable number.
 
-### Type Name
-
-
 ## Recommendation
 
 - Use the following words, case insensitive: [`true` `false` `on` `off` `yes` `no`]
