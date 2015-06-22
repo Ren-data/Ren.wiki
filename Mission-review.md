@@ -8,7 +8,7 @@ This kind of qualification is usually reserved for programming languages, so thi
 
 3) _Improve the data signal-to-noise ratio_
 
-The first goal that I would expect is: "Interoperability between Rebol format (R3) and other languages". I consider this the only goal worth working for and it's missing from the list! :-\
+The first goal that I would expect is: "Interoperability between Rebol family (Redbol) and other languages". I consider this the only goal worth working for and it's missing from the list! :-\
 
 4) _Define common, useful datatypes_
 
