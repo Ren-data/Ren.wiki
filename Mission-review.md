@@ -10,7 +10,7 @@ It sounds fuzzy to me. It should start rather with "Ren is a text-oriented, huma
 
 This kind of qualification is usually reserved for programming languages, so this makes Ren sounds like a source code format rather than a data format to me. Also, this probably won't be true unless all the Ren implementations have a native datatype corresponding to each of Ren's ones (e.g. word! becoming a string makes that statement false to me).
 
-> I understand. We can lose this but, again, Ren having types does not imply anything about their implementation in a given language. It just means we define words that map to lexical forms. Would you say, instead, that Ren doesn't have types? --Gregg
+> I understand. We can lose this but, again, Ren having types does not imply anything about their implementation in a given language. It just means we define words that map to lexical forms. Would you say, instead, that Ren doesn't have types? And if we *just* said Ren is *not* a language, and that the syntax defines the type, how is this not clear and accurate? --Gregg
 
 3) _Improve the data signal-to-noise ratio_
 
