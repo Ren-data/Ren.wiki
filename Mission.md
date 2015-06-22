@@ -19,6 +19,21 @@ Ren is a lightweight data-exchange text format. It is programming language indep
 - Configuration files
 - Messaging
 
+-------------------------
+
+### Alt Mission (per Doc's comments)
+
+Ren is a text-oriented, human readable data format.
+
+#### Goals
+- Interoperability between Rebol family (Redbol) and other languages
+- Have a rich set of datatypes with syntax closer to the commonly used one in human-to-human communication
+- Be easy for humans to read and write
+- Keep it simple, but not too simple
+
+#### Uses
+- Simple communication between people and machines
+- Configuration files
 
 -------------------------
 
