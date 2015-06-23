@@ -46,7 +46,7 @@ This goal is probably contradictory with having a "rich set of datatypes", so I 
 
 > I can hardly see how Ren can ever be "easy to parse and generate". Richness in lexical forms implies a bigger and more complex set of grammar rules, that's unavoidable. That's why I think this sentence is not helpful. --Nenad
 
-> I think it's critical to say we at least value the concept, and we tried.
+> I think it's critical to say we at least value the concept, and we tried. --Gregg
 
 6) _Data exchange between people and machines_
 
@@ -62,7 +62,7 @@ This implies some form of Ren-specific database engine (else it's just a blob of
 
 > Ok, maybe I am too nit-picking here. ;-) --Nenad
 
-> :-) This is another marketing item as well. 
+> :-) This is another marketing item as well. --Gregg
 
 8) _Messaging_
 
@@ -72,4 +72,4 @@ This is a word I am uncomfortable with, as it is used in computing to mean many 
 
 > How is then "Messaging" different from "Data exchange" (that is already mentioned earlier) in this context? --Nenad
 
-> I think of it like `on` and `off` versus `true` and `false`. "Messaging" feels more dynamic to me. Marketing again. Whatever bullet items we decide on, the Goals and Uses lists should be symmetrical in number for aesthetic reasons. :-)
+> I think of it like `on` and `off` versus `true` and `false`. "Messaging" feels more dynamic to me. Marketing again. Whatever bullet items we decide on, the Goals and Uses lists should be symmetrical in number for aesthetic reasons. :-) --Gregg
