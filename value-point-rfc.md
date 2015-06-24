@@ -232,3 +232,7 @@ Examples:
         [[100.2, 0.2], [100.8, 0.2], [100.8, 0.8], [100.2, 0.8], [100.2, 0.2]]]
       ]
     }
+
+[ISO 6709](https://en.wikipedia.org/wiki/ISO_6709)
+
+[W3 org Geo] (http://www.w3.org/2005/Incubator/geo/Wiki/LatitudeLongitudeAltitude)
