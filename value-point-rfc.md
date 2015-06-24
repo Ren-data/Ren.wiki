@@ -271,4 +271,4 @@ A string expression of a point consists of latitude, longitude, height or depth,
 > This is an interesting format, being fixed size, and with lat/long having even/odd lengths. That's not very
 easy for people to scan though. Fractional decimals make much more sense. Requiring the sign, which is used as a delimiter, doesn't match the rest of Ren very well. Using an explicit delimiter is better. "CRS" is their delimiter for the Coordinate Reference System, but it then blends into the system ID that follows. `/` is their end mark delimiter, which we don't need.
 
-[W3 org Geo] (http://www.w3.org/2005/Incubator/geo/Wiki/LatitudeLongitudeAltitude)
+[W3 org Geo] (http://www.w3.org/2005/Incubator/geo/Wiki/LatitudeLongitudeAltitude) *Inactive. Based on ISO6709*
