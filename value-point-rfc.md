@@ -18,7 +18,7 @@ means points can have 2 or more axes, with no upper limit. While that offers fle
 
 Tighter constraints imposed now also ensure that existing data won't be invalidated if more axes are allowed in the future.
 
-We also need to remember that there are multiple ways Ren is used; the matrix of man-machine exchanges. Constraints we apply for humans should not excessively limit machine exchanges, especially if a majority of human interaction scenarios are not impacted by relaxed constraints. That is, if people use and see integer pairs 95% of the time, we should not say that 4-axis decimal values should be entirely disallowed.
+We also need to remember that there are multiple ways Ren is used; the matrix of man-machine exchanges. Constraints we apply for humans should not excessively limit machine exchanges, especially if a majority of human interaction scenarios are not impacted by relaxed constraints. That is, if people use and see integer pairs 95% of the time, we should not say that 4-axis decimal values should be entirely disallowed. We also need to consider how it might be implemented. Are 3 axes much harder than 2? 4 versus 3? Unlimited versus limited?
 
 ## Recommendation
 
