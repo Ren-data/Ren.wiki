@@ -155,6 +155,9 @@ Examples:
     pos: [lat 40.26.46 long -79.58.56]
     pos: [x 40.26.46 y -79.58.56 z 817]
 
+    pos: [lat 40x26x46 long -79x58x56]
+    pos: [x 40x26x46 y -79x58x56 z 817]
+
     points: [40°26'46''N-79°58'56''W 40°26'46''N-79°58'57''W 40°26'46''N-79°58'58''W 40°26'46''N-79°58'59''W]
     points: [[-97.06138 32.837] [-97.06133 32.836] [-97.06124 32.834] [-97.06127 32.832]]
     points: [ -97.06138x32.837   -97.06133x32.836   -97.06124x32.834   -97.06127x32.832 ]
@@ -233,6 +236,39 @@ Examples:
       ]
     }
 
-[ISO 6709](https://en.wikipedia.org/wiki/ISO_6709)
+[ISO 6709](https://en.wikipedia.org/wiki/ISO_6709) Standard representation of geographic point location by coordinates is the international standard for representation of latitude, longitude and altitude for geographic point locations.
+
+A geographical point is specified by the following four items:
+
+- First horizontal coordinate (x), such as latitude
+- Second horizontal coordinate (y), such as longitude
+- Vertical coordinate, i.e. height or depth (optional)
+- Identification of coordinate reference system (CRS) (optional)
+
+Order, positive direction, and units of coordinates are supposed to be defined by the CRS. When CRS identification is missing, the data must be interpreted by the following conventions:
+
+- Latitude comes before longitude
+- North latitude is positive
+- East longitude is positive
+- **Fraction of degrees is preferred in digital data exchange, while sexagesimal notation is tolerated for compatibility**
+
+There is no such interpretation rule for vertical coordinates.
+
+A string expression of a point consists of latitude, longitude, height or depth, CRS identifier, and trailing solidus (/) without any delimiting character. When height or depth is used, there must be CRS identifier.
+
+**Latitude/Longtidue are numbers preceded by a sign character. The integer part of the number is a fixed length. The number of digits in that part indicates the units, thus leading zero(es) must be filled when necessary. The fractional part must have the appropriate number of digits to represent the required precision of the coordinate.**
+
+- Atlantic Ocean +00-025/
+- France +46+002/
+  - Paris +48.52+002.20/
+    - Eiffel Tower +48.8577+002.295/
+- Mount Everest +27.5916+086.5640+8850CRSWGS_84/
+- South Pole -90+000+2800CRSWGS_84/
+- United States +38-097/
+  - New York City +40.75-074.00/
+    - Statue of Liberty +40.6894-074.0447/
+
+> This is an interesting format, being fixed size, and with lat/long having even/odd lengths. That's not very
+easy for people to scan though. Fractional decimals make much more sense. Requiring the sign, which is used as a delimiter, doesn't match the rest of Ren very well. Using an explicit delimiter is better. "CRS" is their delimiter for the Coordinate Reference System, but it then blends into the system ID that follows. `/` is their end mark delimiter, which we don't need.
 
 [W3 org Geo] (http://www.w3.org/2005/Incubator/geo/Wiki/LatitudeLongitudeAltitude)
