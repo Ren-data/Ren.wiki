@@ -24,6 +24,7 @@ We also need to remember that there are multiple ways Ren is used; the matrix of
 
 - Base the format on the Rebol pair! notation, using `x` as the delimiter
 - Allow decimal values, including group separators between digits
+- When used for Geo coordinates, values represent decimal degrees
 - Limit points to a maximum of 4 parts (i.e. 4-axis values)
 - Use the names `pair`, `triplet`, and `quad` for 2, 3, and 4-axis values respectively
 - Use the name `point` or `any-point` to encompass all of the above
