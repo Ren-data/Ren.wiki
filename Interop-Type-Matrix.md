@@ -1,3 +1,5 @@
+Needs to be cleaned up. And see why github table format wraps the first col on impl-string when committed, but not in preview.
+
 |    Ren           | REBOL/Red      | Javascript | Java   | .NET       | PHP        | Python         | Ruby       | Wolfram |
 |------------------|----------------|------------|--------|------------|------------|----------------|------------|---------|
 | binary           | binary!        |            |        |            |            | bytes          |            |         |
