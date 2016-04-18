@@ -1,5 +1,7 @@
 Raw thoughts.
 
+|    Ren        | REBOL/Red      | Javascript | Java   | .NET       | PHP        | Python         | Ruby       | Wolfram |
+|---------------|----------------|------------|--------|------------|------------|----------------|------------|---------|
     Ren         REBOL/Red       Javascript  Java    .NET        PHP         Python          Ruby        Wolfram
     
     binary      binary!                                                     bytes
