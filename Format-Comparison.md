@@ -25,8 +25,8 @@
                     decimal                     float       float
       money         money       -               -           -
       percent       percent     -               -           -
-      INF           INF†        -               -           .inf
-      NaN           NaN†        -               -           .NaN
+      1.#INF        1.#INF†     -               -           .inf
+      1.#NaN        1.#NaN†     -               -           .NaN
       quantity      -           -               -           -
                                 
     binary                      
