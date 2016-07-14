@@ -1,16 +1,27 @@
 ## Purpose
 
+An identifier that, while it can be used in any way, conveys the meaning that it refers to something else. For example, user handles (`@name`), a cross-reference location or annotation (`@source.code#add`, `@version 1.2.3`), or an address/offset (`@1234:0030`).
+
 ## Goals
+
+- Provide functionality similar to the Issue type, but with a distinct sigil that conveys a different meaning.
+- Support the now-common format for user nicknames.
+- Be usable in more cases, and with a more general name, than the Email type.
+- Still be usable if the `@name` trend fades.
 
 ## Rationale
 
+The `@name` format is everywhere now, and will likely last for some time. Even if that use fades, the concept of a reference to something else is universal. Word values fill that need as well, but are more symbolic of references to values rather than people, places, or things.
+
 ## Recommendation
 
-- Base the format on ...
-- Allow ... including ...
-- Disallow ...
+Treat it as an implied string, in the context of Ren. This allows more non-breaking tokens in the lexical space.
+
+- Base the format on Issue, using `@` as the sigil instead of `#`.
+- Allow all standard non-breaking characters, and also `:#,`
+- Disallow standard breaking characters `[ ] { } " ( ) / \ @ $ % ^ ; < >`
 - Limit ...
-- Use the names ...
+- Use the names: `Ref`, `ref!`
 
 -------------------------
 
