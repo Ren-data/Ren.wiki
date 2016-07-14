@@ -1,3 +1,5 @@
+# **DRAFT**
+
 ## Purpose
 
 An identifier that, while it can be used in any way, conveys the meaning that it refers to something else. For example, user handles (`@name`), a cross-reference location or annotation (`@source.code#add`, `@version 1.2.3`), or an address/offset (`@1234:0030`).
@@ -26,6 +28,10 @@ Treat it as an implied string, in the context of Ren. This allows more non-break
 -------------------------
 
 ## Grammar
+
+Refs start with an at sign (`@`) and continue until the first delimiting character (such as a space) is reached.
+
+*Formal grammar TBD*
 
 -------------------------
 
