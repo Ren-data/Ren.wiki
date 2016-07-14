@@ -20,8 +20,8 @@ The `@name` format is everywhere now, and will likely last for some time. Even i
 Treat it as an implied string, in the context of Ren. This allows more non-breaking tokens in the lexical space.
 
 - Base the format on Issue, using `@` as the sigil instead of `#`.
-- Allow all standard non-breaking characters, and also `:#,`
-- Disallow standard breaking characters `[ ] { } " ( ) / \ @ $ % ^ ; < >`
+- Allow all standard non-breaking characters, and also `:#@$,/\%^'`
+- Disallow standard breaking characters `[ ] { } " ( ) ; < >`
 - Limit ...
 - Use the names: `Ref`, `ref!`
 
