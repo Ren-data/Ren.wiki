@@ -24,8 +24,9 @@ Treat it as an implied string, in the context of Ren. This allows more non-break
 - Disallow standard breaking characters `[ ] { } " ( ) ; < >`
 - Limit ...
 - Use the names: `Ref`, `ref!`
+- Other leading name choices: `at!`, `label!`
 
-Other names that were considered: `reference addr target at attention locus address location`
+Other names that were considered or proposed: `reference addr target attention locus address location badge cite handle quote`
 
 A number of names ending in "tag" were also considered, when `hashtag!` was considered as an alternate name for `issue!`.
 
